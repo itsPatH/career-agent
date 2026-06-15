@@ -1,4 +1,5 @@
 # career-agent
+<<<<<<< HEAD
 
 [🇺🇸 English](#english) | [🇪🇸 Español](#español)
 
@@ -129,3 +130,6 @@ career-agent/
 ```bash
 docker compose up   # levantará frontend + api + db
 ```
+=======
+Career Agent es una plataforma impulsada por IA que ayuda a profesionales tecnológicos a analizar ofertas laborales, adaptar CVs, generar cartas de presentación y gestionar postulaciones utilizando un perfil maestro verificable.
+>>>>>>> 58c920503c7501a1d5a0d3d5e3f99b24e909fe5f
